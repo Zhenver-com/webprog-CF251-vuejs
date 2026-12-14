@@ -1,0 +1,138 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: "Impact", "Arial Black", "Segoe UI", sans-serif;
+  color: #f5f5f5;
+}
+
+.gta-bg {
+  position: relative;
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 24px;
+  overflow: hidden;
+  background:
+    radial-gradient(circle at 20% 15%, rgba(245, 197, 66, 0.22) 0%, transparent 45%),
+    radial-gradient(circle at 80% 85%, rgba(62, 180, 137, 0.16) 0%, transparent 45%),
+    linear-gradient(145deg, #0b0c10 0%, #161821 55%, #090a0d 100%);
+}
+
+/* Subtle Street / HUD Grid */
+.city-grid {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  background-image:
+    linear-gradient(to right, rgba(245, 197, 66, 0.06) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(245, 197, 66, 0.06) 1px, transparent 1px);
+  background-size: 36px 36px;
+}
+
+.gta-card {
+  position: relative;
+  z-index: 2;
+  width: 100%;
+  max-width: 450px;
+  padding: 32px 26px 26px;
+  border-radius: 8px;
+  background: rgba(18, 20, 28, 0.94);
+  border: 2px solid #d4af37;
+  box-shadow:
+    0 18px 40px rgba(0, 0, 0, 0.75),
+    0 0 0 4px rgba(212, 175, 55, 0.14);
+}
+
+.gta-tag {
+  display: inline-block;
+  margin-bottom: 14px;
+  padding: 4px 10px;
+  font-family: "Segoe UI", Arial, sans-serif;
+  font-size: 0.72rem;
+  font-weight: 800;
+  letter-spacing: 2px;
+  color: #111217;
+  background: linear-gradient(90deg, #f5c542 0%, #d4af37 100%);
+  border-radius: 3px;
+}
+
+.gta-btn {
+  display: block;
+  width: 100%;
+  padding: 13px 16px;
+  border: 2px solid #f5c542;
+  border-radius: 5px;
+  font-family: "Impact", "Arial Black", sans-serif;
+  font-size: 1.2rem;
+  letter-spacing: 1.5px;
+  text-transform: uppercase;
+  color: #111217;
+  background: linear-gradient(180deg, #ffd452 0%, #d4af37 100%);
+  box-shadow: 0 6px 0 #7a6012, 0 12px 20px rgba(0, 0, 0, 0.5);
+  cursor: pointer;
+  transition: transform 0.12s ease, box-shadow 0.12s ease;
+}
+
+.gta-btn:hover {
+  transform: translateY(-2px);
+  filter: brightness(1.05);
+}
+
+.gta-btn:active {
+  transform: translateY(3px);
+  box-shadow: 0 2px 0 #7a6012;
+}
+
+.gta-greeting {
+  margin-top: 16px;
+  padding: 12px 14px;
+  border-left: 5px solid #43b581;
+  border-radius: 4px;
+  background: rgba(67, 181, 129, 0.14);
+  color: #8bf0be;
+  font-family: "Segoe UI", Arial, sans-serif;
+  font-size: 1rem;
+  font-weight: 700;
+  letter-spacing: 0.4px;
+  text-align: center;
+}
+
+.gta-stats {
+  margin-top: 22px;
+  padding-top: 10px;
+  border-top: 1px solid rgba(212, 175, 55, 0.35);
+  font-family: "Segoe UI", Arial, sans-serif;
+}
+
+.stat-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+  padding: 9px 4px;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+.stat-row:last-child {
+  border-bottom: none;
+}
+
+.stat-label {
+  font-size: 0.78rem;
+  font-weight: 800;
+  letter-spacing: 1.2px;
+  color: #f5c542;
+  white-space: nowrap;
+}
+
+.stat-value {
+  font-size: 0.94rem;
+  font-weight: 600;
+  color: #f2f3f7;
+  text-align: right;
+}

@@ -3,24 +3,50 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Hello World Vue</title>
+  <title>Hello World — Zhen (GTA Theme)</title>
+  <link rel="stylesheet" href="css/style.css" />
   <script src="https://unpkg.com/vue@3/dist/vue.global.js"></script>
 </head>
 <body>
-  <div id="app">
-    <h1>{{ message }}</h1>
+  <div id="app" class="gta-bg">
+    <div class="city-grid" aria-hidden="true"></div>
+
+    <main class="gta-card">
+      <div class="gta-tag">GRAND THEFT AUTO • CF251</div>
+
+      <button type="button" class="gta-btn" @click="toggleGreeting">
+        {{ greetingShown ? "HIDE MISSION BRIEF" : "Hello World" }}
+      </button>
+
+      <p v-if="greetingShown" class="gta-greeting">
+        Hi, I am Zhen from CF251!
+      </p>
+
+      <section class="gta-stats">
+        <div class="stat-row">
+          <span class="stat-label">NAME</span>
+          <span class="stat-value">Krissh Zhenver Macatuggal</span>
+        </div>
+        <div class="stat-row">
+          <span class="stat-label">NICKNAME</span>
+          <span class="stat-value">Zhen</span>
+        </div>
+        <div class="stat-row">
+          <span class="stat-label">COURSE</span>
+          <span class="stat-value">BS IT</span>
+        </div>
+        <div class="stat-row">
+          <span class="label stat-label">SECTION</span>
+          <span class="stat-value">CF251</span>
+        </div>
+        <div class="stat-row">
+          <span class="stat-label">RIDES & PLAY</span>
+          <span class="stat-value">Motorcycles • Bikes • Racing • Basketball</span>
+        </div>
+      </section>
+    </main>
   </div>
 
-  <script>
-    const { createApp } = Vue;
-
-    createApp({
-      data() {
-        return {
-          message: "Hello World!"
-        };
-      }
-    }).mount("#app");
-  </script>
+  <script src="js/app.js"></script>
 </body>
 </html>
