@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>v-for Directive Images — Krissh Zhenver (CF251)</title>
+  <link rel="stylesheet" href="css/profile.css" />
+  <script src="https://unpkg.com/vue@3/dist/vue.global.js"></script>
+</head>
+<body>
+  <div id="gallery-app" class="street-bg">
+    <main class="street-gallery-container">
+      <div class="street-header">
+        <span class="street-badge">LOS SANTOS / HIGHWAY RUN</span>
+        <h1>Krissh Zhenver — Street & Ride Gallery</h1>
+        <p>Rendered using Vue 3 <code>v-for</code> directive</p>
+      </div>
+
+      <div class="street-grid">
+        <article v-for="item in rides" :key="item.id" class="street-card">
+          <img :src="item.src" :alt="item.alt" class="street-img" />
+          <div class="street-caption">
+            <span class="street-tag">{{ item.tag }}</span>
+            <h2 class="street-title">{{ item.title }}</h2>
+            <p class="street-note">{{ item.caption }}</p>
+          </div>
+        </article>
+      </div>
+
+      <div class="street-actions">
+        <a href="profile.html" class="street-btn">← Back to Profile</a>
+        <a href="index.html" class="street-btn street-btn-alt">Hello World</a>
+      </div>
+    </main>
+  </div>
+
+  <script src="js/gallery.js"></script>
+</body>
+</html>
